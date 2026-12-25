@@ -16,13 +16,23 @@
     "test": "node --test tests/*.test.mjs"
   },
   "dependencies": {
-    "astro": "^7.4.2",
-    "@astrojs/markdown-remark": "^7.3.4"
+    "@astrojs/markdown-remark": "^7.4.0",
+    "astro": "^7.5.3"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
-    "typescript": "^6.0.3",
-    "pagefind": "^1.5.2",
-    "linkedom": "^0.18.12"
+    "@emnapi/runtime": "1.11.3",
+    "linkedom": "^0.18.15",
+    "pagefind": "^1.6.0",
+    "typescript": "^6.0.3"
+  },
+  "pnpm": {
+    "overrides": {
+      "fast-uri@<3.1.9": "^3.1.9",
+      "semver@7.8.5": "^7.8.6",
+      "css-what@7": "^8.1.0",
+      "domutils@3": "^4.1.2",
+      "parse5@7": "^8.1.1"
+    }
   }
 }
